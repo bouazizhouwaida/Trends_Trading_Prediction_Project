@@ -1,0 +1,1 @@
+# Trends_Trading_Prediction_Project
